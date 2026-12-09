@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تحميل التطبيق</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background: #f4f7fb;
+    color: #263248;
+    min-height: 100vh;
+}
+
+header {
+    background: #ffffff;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 10px #0000000d;
+}
+
+header h2 {
+    color: #1769e0;
+}
+
+.container {
+    max-width: 500px;
+    margin: 55px auto;
+    padding: 20px;
+}
+
+.app-card {
+    background: white;
+    padding: 30px 22px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 30px #0000000d;
+}
+
+.app-icon {
+    width: 110px;
+    height: 110px;
+    border-radius: 25px;
+    object-fit: cover;
+    background: #e9eff8;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.description {
+    color: #718096;
+    line-height: 1.9;
+    margin-bottom: 22px;
+}
+
+.details {
+    background: #f5f8fc;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    line-height: 2.2;
+    text-align: right;
+}
+
+.download {
+    display: block;
+    background: #1769e0;
+    color: white;
+    padding: 16px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: .2s;
+}
+
+.download:hover {
+    background: #1053b5;
+    transform: translateY(-2px);
+}
+
+.note {
+    color: #8491a5;
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #8491a5;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>متجر التطبيقات</h2>
+</header>
+
+<div class="container">
+
+    <div class="app-card">
+
+        <img src="icon.png" class="app-icon" alt="أيقونة التطبيق">
+
+        <h1>اسم التطبيق</h1>
+
+        <p class="description">
+            مرحباً بك! يمكنك تحميل تطبيقنا وتثبيته
+            على هاتفك الأندرويد مجاناً.
+        </p>
+
+        <div class="details">
+            <p>📱 النظام: Android</p>
+            <p>🔢 الإصدار: 1.0.0</p>
+            <p>📦 الصيغة: APK</p>
+            <p>💰 السعر: مجاني</p>
+        </div>
+
+        <a href="jobs.apk"
+           class="download"
+           download>
+           ⬇ تحميل التطبيق الآن
+        </a>
+
+        <p class="note">
+            بعد التحميل افتح ملف APK لإكمال التثبيت.
+        </p>
+
+    </div>
+
+</div>
+
+<footer>
+    جميع الحقوق محفوظة © 2026
+</footer>
+
+</body>
+</html>
